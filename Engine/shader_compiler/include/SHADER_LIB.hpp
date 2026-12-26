@@ -7,8 +7,8 @@
 /*
 *  Copyright (c) 2026 CortexR7
 *
-*  This header only exists so you dont need to include both headrs aalways u can simply include this one
-*  and you are done. 
+*  This header only exists so you dont need to include both headrs always u can simply include this one
+*  and you are done.
 */
 
 #endif

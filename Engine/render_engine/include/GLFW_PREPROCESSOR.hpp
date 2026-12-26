@@ -1,10 +1,18 @@
 #ifndef GLFW_PREPROCESSOR_HPP
 #define GLFW_PREPROCESSOR_HPP
 
+/*
+*  Copyright (c) 2026 CortexR7
+*
+*  required preprocessor logic to expose proper GLFW header based on current OS
+*
+*  ____SUPPORTED_OS_LIST______
+*  [Linux, Windows 11]
+*/
+
 
 #include <GLFW/glfw3.h>
 
-// required preprocessor logic to expose proper header based on current OS
 #ifdef _WIN32
     #define GLFW_INCLUDE_VULKAN
     #define VK_USE_PLATFORM_WIN32_KHR
