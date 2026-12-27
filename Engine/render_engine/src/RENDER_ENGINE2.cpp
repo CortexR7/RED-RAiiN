@@ -4,7 +4,7 @@
 
 void RENDER_ENGINE2::INIT_ENGINE()
 {
-    VK_INSTANCE.INIT_INSTANCE();
+    VK_INSTANCE.INIT_INSTANCE(true);
     DEBUG_LOG("Vulkan instance created successfully!");
     MAIN_WINDOW.INIT_WINDOW(this->VK_INSTANCE);
     this->INIT_WINDOW_CALLBACKS();

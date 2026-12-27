@@ -6,7 +6,7 @@
 #include <GLFW_PREPROCESSOR.hpp>
 
 #define DEBUG_ON
-#define VALIDATION_LAYER_ON true    // set this to false or true
+#define VALIDATION_LAYER_ON false    // set this to false or true
 #include <ETL.hpp>
 
 /*
@@ -30,7 +30,8 @@ class VULKAN_INSTANCE{
 
     public:
     VkInstance& getInstance();
-    void INIT_INSTANCE();
+    void INIT_INSTANCE();                       // NOTE: By default this wont apply validation layers
+    void INIT_INSTANCE(bool validationLayer);   // NOTE: Controls wether validation gets enabled or satys disabled explicitly
 
     void FREE();
 };
