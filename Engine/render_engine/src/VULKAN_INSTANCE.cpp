@@ -3,6 +3,12 @@
 #include <iostream>
 #include <stdexcept>
 
+/*
+ * Please cosider splitting validation layer handling and actual instance creation in the future
+ *
+ * STATUS: Not done !               Task created on 29.12.2026 21:31
+ */
+
 // setters and getters
 VkInstance& VULKAN_INSTANCE::getInstance()
 {
